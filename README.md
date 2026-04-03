@@ -133,11 +133,6 @@
 - 建议定期更换 Token 防盗链密钥
 - 确保又拍云操作员账号权限设置合理
 
-## 📥 下载
-
-- **GitHub Releases**：[https://github.com/yourusername/UpyunFile/releases](https://github.com/yourusername/UpyunFile/releases)
-- **直接下载**：[UpyunFile-v1.2.zip](#)
-
 ## 🤝 贡献
 
 欢迎提交 Issue 或 Pull Request 来帮助改进这个插件！
